@@ -1,0 +1,105 @@
+/*
+Theme Name:   Flipping Child
+Theme URI:    https://github.com/Nurunnabi667/Real-Estate-House-Flipping-Website
+Description:  Child theme of Hello Elementor for the Real Estate House Flipping website. Adds brand colors, button styles and lead-form styling.
+Author:       Nurun Nabi Prince
+Author URI:   https://github.com/Nurunnabi667
+Template:     hello-elementor
+Version:      1.0.0
+License:      GPL-2.0-or-later
+License URI:  https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:  flipping-child
+*/
+
+/* ---------- Brand colors ---------- */
+:root {
+	--fc-primary: #0b3d5c;     /* deep navy: trust */
+	--fc-accent: #f59e0b;      /* amber: calls to action */
+	--fc-text: #1f2937;
+	--fc-muted: #6b7280;
+	--fc-bg-soft: #f3f6f9;
+	--fc-radius: 8px;
+}
+
+body {
+	color: var(--fc-text);
+}
+
+/* ---------- Buttons ---------- */
+.elementor-button,
+.wp-block-button__link,
+.wpforms-submit,
+.wpcf7-submit {
+	background-color: var(--fc-accent);
+	color: #ffffff;
+	border: 0;
+	border-radius: var(--fc-radius);
+	padding: 14px 28px;
+	font-weight: 600;
+	transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.elementor-button:hover,
+.wp-block-button__link:hover,
+.wpforms-submit:hover,
+.wpcf7-submit:hover {
+	background-color: #d97706;
+	transform: translateY(-1px);
+}
+
+/* ---------- Lead forms (WPForms + Contact Form 7) ---------- */
+.fc-lead-form,
+.wpforms-container,
+.wpcf7 {
+	background: var(--fc-bg-soft);
+	padding: 32px;
+	border-radius: var(--fc-radius);
+}
+
+.wpforms-container input,
+.wpforms-container select,
+.wpforms-container textarea,
+.wpcf7 input:not([type="submit"]),
+.wpcf7 select,
+.wpcf7 textarea {
+	width: 100%;
+	border: 1px solid #d1d5db;
+	border-radius: var(--fc-radius);
+	padding: 12px 14px;
+}
+
+.wpforms-container input:focus,
+.wpcf7 input:focus,
+.wpcf7 textarea:focus {
+	border-color: var(--fc-primary);
+	outline: 2px solid rgba(11, 61, 92, 0.15);
+}
+
+/* ---------- Sticky mobile call button ---------- */
+.fc-call-bar {
+	display: none;
+}
+
+@media (max-width: 767px) {
+	.fc-call-bar {
+		display: block;
+		position: fixed;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		z-index: 999;
+		background: var(--fc-primary);
+		text-align: center;
+		padding: 14px;
+	}
+
+	.fc-call-bar a {
+		color: #ffffff;
+		font-weight: 700;
+		text-decoration: none;
+	}
+
+	body {
+		padding-bottom: 56px; /* keep content above the call bar */
+	}
+}
