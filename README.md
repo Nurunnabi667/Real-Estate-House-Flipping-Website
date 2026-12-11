@@ -22,6 +22,20 @@ A WordPress website project for a **New Jersey–based real estate investment an
 - Yoast SEO or Rank Math for on-page SEO
 - HTML & CSS for custom styling
 
+## Child theme: `flipping-child`
+
+A lightweight child theme of **Hello Elementor**, in [`wp-content/themes/flipping-child`](wp-content/themes/flipping-child).
+
+| Feature | What it does |
+|---|---|
+| Brand styles | Colour variables and consistent button styles for Elementor, Gutenberg, WPForms and Contact Form 7 |
+| Lead form styling | Clean, consistent forms across all lead pages |
+| Mobile call bar | Sticky "Call now" button on phones. Set the number under **Settings → General → Business phone** |
+| `[fc_cta]` shortcode | Quick CTA buttons, e.g. `[fc_cta text="Submit a Property" url="/wholesalers"]` |
+| Performance | Removes WordPress's emoji script from every page |
+
+**Install:** install and activate the free *Hello Elementor* theme, upload the `flipping-child` folder to `wp-content/themes/`, then activate **Flipping Child**.
+
 ## Design goals
 
 - Lead capture on every key page
