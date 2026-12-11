@@ -1,19 +1,34 @@
 # Real Estate House Flipping Website
 
-This is a WordPress website project for a New Jersey-based real estate investment and house flipping business.
+A WordPress website project for a **New Jersey–based real estate investment and house-flipping business**. The site is designed to generate leads from property wholesalers, joint-venture partners and consulting clients.
 
-## Project Overview
+> 🛠️ **Status:** in progress. Screenshots and a live demo link will be added here.
 
-- **Home Page:** Landing page highlighting business, services, and CTAs
-- **Wholesaler Page:** Lead submission form for off-market properties
-- **JV Partnership Page:** Lead form and collaboration info for partners
-- **Construction Consulting:** Consulting services with tailored quotes
-- **About Us:** Company introduction
+## Site structure
 
-## Tech Stack
+| Page | Purpose |
+|---|---|
+| **Home** | Introduces the business and services, with clear calls to action |
+| **Wholesalers** | Lead form for submitting off-market properties |
+| **JV Partnerships** | Partnership information and lead form for investors |
+| **Construction Consulting** | Consulting services with a request-a-quote form |
+| **About Us** | Company story and team introduction |
+
+## Built with
 
 - WordPress
-- PHP, HTML, CSS
-- Elementor / Gutenberg (for page building)
-- WPForms / Contact Form 7
-- SEO: Yoast SEO / RankMath
+- Elementor / Gutenberg for page building
+- WPForms or Contact Form 7 for lead capture
+- Yoast SEO or Rank Math for on-page SEO
+- HTML & CSS for custom styling
+
+## Design goals
+
+- Lead capture on every key page
+- Fast, mobile-friendly layouts
+- A trustworthy, professional look for investors and sellers
+
+---
+
+👤 Built by **Nurun Nabi Prince**, WordPress & Elementor Pro developer
+📩 [Hire me on Upwork](https://www.upwork.com/freelancers/~013503446b244cd9b4) · [View my portfolio](https://github.com/Nurunnabi667/Portfolio)
